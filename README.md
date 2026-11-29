@@ -1,0 +1,1 @@
+# Robotz Home\n\nShared Robotz account portal for Robotz AI products. Authentication is powered by Supabase Auth.\n
