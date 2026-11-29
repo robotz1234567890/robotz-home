@@ -1,0 +1,1 @@
+services:\n  - type: web\n    name: robotz-home\n    runtime: node\n    plan: free\n    region: oregon\n    buildCommand: npm install\n    startCommand: npm start\n    healthCheckPath: /health\n    autoDeploy: true
